@@ -1,1 +1,1 @@
-Welcome to the PixelBooster wiki!
+Devuelveme mi nick... :-P 
